@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emerald Roofing & Construction</title>
+    <style>
+        :root {
+            --emerald-green: #007a33; /* Matches your logo */
+            --dark-slate: #1a1a1a;
+            --silver: #e0e0e0;
+        }
+        body { font-family: 'Arial', sans-serif; margin: 0; color: #333; }
+        
+        header { 
+            background: var(--dark-slate); 
+            padding: 20px 10%; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center;
+            border-bottom: 4px solid var(--emerald-green);
+        }
+
+        .logo { color: white; font-size: 24px; font-weight: bold; text-transform: uppercase; }
+        .logo span { color: var(--emerald-green); }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1632759162353-06606775676e?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .cta-button {
+            background: var(--emerald-green);
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .cta-button:hover { background: #005a26; }
+        
+        .services { padding: 50px 10%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .service-card { border: 1px solid #ddd; padding: 20px; text-align: center; border-radius: 8px; }
+        .service-card i { color: var(--emerald-green); font-size: 40px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">EMERALD <span>ROOFING</span></div>
+        <div style="color: white;">📞 (555) 123-4567</div>
+    </header>
+
+    <section class="hero">
+        <h1>Premium Roofing & Construction</h1>
+        <p>Quality you can trust. Protection that lasts.</p>
+        <a href="#contact" class="cta-button">GET A FREE ESTIMATE</a>
+    </section>
+
+    <section class="services">
+        <div class="service-card">
+            <h3>Roof Repairs</h3>
+            <p>From leaks to storm damage, we've got you covered.</p>
+        </div>
+        <div class="service-card">
+            <h3>New Roofs</h3>
+            <p>Expert installation with the best materials in the industry.</p>
+        </div>
+        <div class="service-card">
+            <h3>Masonry</h3>
+            <p>Beautiful, durable stonework and concrete services.</p>
+        </div>
+    </section>
+
+</body>
+</html>
